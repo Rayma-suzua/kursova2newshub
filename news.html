@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>NewsHub - Новина</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+<header>
+  <div class="logo">NewsHub</div>
+
+  <nav>
+    <a href="index.html">Головна</a>
+    <div class="nav-dropdown">
+      <a href="#" id="categoriesBtn">Категорії ▾</a>
+      <div class="dropdown-menu" id="dropdownMenu">
+        <a href="#" data-category="all">Всі</a>
+        <a href="#" data-category="Технології">Технології</a>
+        <a href="#" data-category="Ігри">Ігри</a>
+        <a href="#" data-category="Кіно">Кіно</a>
+        <a href="#" data-category="Спорт">Спорт</a>
+        <a href="#" data-category="Наука">Наука</a>
+      </div>
+    </div>
+  </nav>
+
+  <button onclick="window.location.href='index.html'">Назад</button>
+</header>
+
+
+
+<div class="news-page">
+
+  <h1 id="newsTitle">Нова технологія штучного інтелекту</h1>
+
+  <div class="meta">
+    <span id="newsCategory">Технології</span>
+    <span>•</span>
+    <span>25.05.2026</span>
+  </div>
+
+
+
+  <img id="newsImage" src="  " alt="news">
+  <p id="newsText1">  </p>
+  <p id="newsText2">   </p>
+
+
+  <div id="adminPanel" style="display:none; margin-top:20px;">
+    <button id="editBtn">Редагувати</button>
+    <button id="saveBtn" style="display:none; background:#27ae60;">Зберегти</button>
+  </div>
+
+
+
+  <div class="comments">
+    <h3>Коментарі</h3>
+    <div id="commentList"></div>
+    <textarea id="commentInput" placeholder="Написати коментар..."></textarea>
+    <button id="sendComment" type="button">Надіслати</button>
+    <p class="hint">Увійдіть, щоб залишати коментарі</p>
+  </div>
+
+</div>
+
+
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>

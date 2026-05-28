@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewsHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+<header>
+    <div class="logo">NewsHub</div>
+
+    <nav>
+        <a href="#">Головна</a>
+        <div class="nav-dropdown">
+            <a href="#" id="categoriesBtn">Категорії ▾</a>
+            <div class="dropdown-menu" id="dropdownMenu">
+                <a href="#" data-category="all">Всі</a>
+                <a href="#" data-category="Технології">Технології</a>
+                <a href="#" data-category="Наука">Наука</a>
+                <a href="#" data-category="Спорт">Спорт</a>
+                <a href="#" data-category="Кіно">Кіно</a>
+                <a href="#" data-category="Ігри">Ігри</a>
+                <a href="#" data-category="Бізнес">Бізнес</a>
+                <a href="#" data-category="Здоров'я">Здоров'я</a>
+                <a href="#" data-category="Політика">Політика</a>
+                <a href="#" data-category="Новини">Новини</a>
+            </div>
+        </div>
+        <a href="#">Популярне</a>
+    </nav>
+
+    <div class="header-right">
+        <input type="text" id="searchInput" placeholder="Пошук новин...">
+
+        <button id="loginBtn">Увійти</button>
+    </div>
+</header>
+
+
+
+<div class="modal" id="loginModal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+
+        <h2>Вхід</h2>
+
+        <input type="text" placeholder="Логін">
+        <input type="password" placeholder="Пароль">
+
+        <button class="submit-btn">Увійти</button>
+    </div>
+</div>
+
+
+
+<section class="hero" id="heroSection">
+    <div class="hero-content">
+        <h1 id="heroTitle">Головна новина дня</h1>
+        <p id="heroDesc">Завантаження...</p>
+        <a id="heroLink" href="#" target="_blank"><button>Читати більше</button></a>
+    </div>
+</section>
+
+
+
+<div id="addNewsPanel" style="display:none; padding: 0 60px 20px;">
+    <div id="addNewsForm" style="display:none; background:#171717; border-radius:20px; padding:25px; flex-direction:column; gap:12px;">
+        <h3>Нова новина</h3>
+        <input id="newTitle" type="text" placeholder="Заголовок" style="padding:10px; background:#222; border:1px solid #333; color:white; border-radius:10px;">
+        <input id="newCategory" type="text" placeholder="Категорія" style="padding:10px; background:#222; border:1px solid #333; color:white; border-radius:10px;">
+        <input id="newDesc" type="text" placeholder="Короткий опис" style="padding:10px; background:#222; border:1px solid #333; color:white; border-radius:10px;">
+        <input id="newImage" type="text" placeholder="URL картинки" style="padding:10px; background:#222; border:1px solid #333; color:white; border-radius:10px;">
+        <div style="display:flex; gap:10px;">
+            <button id="saveNewsBtn" style="background:#27ae60;">Зберегти</button>
+            <button id="cancelNewsBtn" style="background:#555;">Скасувати</button>
+        </div>
+    </div>
+    <button id="addNewsBtn" style="width:100%; padding:20px; background:#171717; border:2px dashed #3d6df2; border-radius:20px; font-size:18px;">+ Додати новину</button>
+</div>
+
+
+
+<section class="news-section" id="newsGrid">
+
+</section>
+
+
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>

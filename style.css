@@ -1,0 +1,313 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 60px;
+
+    background: #151515;
+    border-bottom: 1px solid #262626;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #cfcfcf;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.header-right {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.header-right input {
+    padding: 10px 15px;
+
+    background: #202020;
+    border: 1px solid #333;
+    border-radius: 10px;
+
+    color: white;
+}
+
+button {
+    padding: 10px 18px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #3d6df2;
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5a84ff;
+}
+
+
+
+
+
+.hero {
+    padding: 80px 60px;
+}
+
+.hero-content {
+    background: #171717;
+
+    padding: 50px;
+
+    border-radius: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 700px;
+    line-height: 1.6;
+
+    color: #b8b8b8;
+
+    margin-bottom: 25px;
+}
+
+
+
+.news-section {
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+    gap: 25px;
+
+    padding: 0 60px 60px;
+}
+
+.news-card {
+    background: #171717;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    transition: 0.3s;
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+}
+
+.news-card img {
+    width: 100%;
+    height: 200px;
+
+    object-fit: cover;
+}
+
+.news-content {
+    padding: 20px;
+}
+
+.category {
+    color: #6ea3ff;
+    font-size: 14px;
+}
+
+.news-content h3 {
+    margin: 15px 0;
+}
+
+.news-content p {
+    color: #b3b3b3;
+    line-height: 1.5;
+}
+
+
+
+
+.modal {
+    display: none;
+
+    position: fixed;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.7);
+
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: #171717;
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+    width: 350px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 15px;
+
+    position: relative;
+}
+
+.modal-content input {
+    padding: 12px;
+
+    border-radius: 10px;
+
+    border: 1px solid #333;
+
+    background: #222;
+
+    color: white;
+}
+
+.close {
+    position: absolute;
+
+    right: 20px;
+    top: 15px;
+
+    cursor: pointer;
+
+    font-size: 22px;
+}
+
+
+.news-page {
+    padding: 50px 20%;
+    color: white;
+}
+
+.news-page h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.meta {
+    display: flex;
+    gap: 10px;
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+.news-page img {
+    width: 100%;
+    border-radius: 15px;
+    margin: 25px 0;
+}
+
+.comments {
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+}
+
+.comment {
+    background: #1a1a1a;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+
+textarea {
+    width: 100%;
+    height: 80px;
+    margin-top: 15px;
+    background: #222;
+    border: 1px solid #333;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.hint {
+    color: #777;
+    font-size: 13px;
+}
+
+.news-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.nav-dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 130%;
+    left: 0;
+    background: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 8px 0;
+    min-width: 160px;
+    z-index: 100;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 10px 20px;
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.dropdown-menu a:hover {
+    background: #252525;
+    color: white;
+}
+
+.dropdown-menu a.active-category {
+    color: #6ea3ff;
+}
+
+.nav-dropdown.open .dropdown-menu {
+    display: block;
+}
